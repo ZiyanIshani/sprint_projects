@@ -1,9 +1,9 @@
 """Seed the mock CRM database with realistic, reproducible fake data.
 
 Usage:
-    python seed.py                       # defaults: 300 accounts, seed 42
-    python seed.py --accounts 1000 --seed 7
-    python seed.py --dsn postgresql://crm:crm@localhost:5432/crm
+    uv run seed.py                       # defaults: 300 accounts, seed 42
+    uv run seed.py --accounts 1000 --seed 7
+    uv run seed.py --dsn postgresql://crm:crm@localhost:5432/crm
 
 Same --seed + --anchor always produces the same data, so eval answers stay stable.
 """
